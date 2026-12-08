@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14233d">
+  <meta name="description" content="An independent, no-judgement revision space for the Level 3 City & Guilds T Level in Design and Development for Engineering and Manufacturing, with a Mechanical Engineering focus.">
+  <meta name="application-name" content="Passing My T Level">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>Passing My T Level | Learn. Practise. Progress.</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app"><div class="loading"><span class="loader"></span><p>Getting your study space ready…</p></div></div>
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>

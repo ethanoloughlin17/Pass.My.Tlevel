@@ -1,0 +1,9 @@
+{
+  "name": "Passing My T Level",
+  "short_name": "Pass My T Level",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#14233d",
+  "description": "Independent Level 3 Mechanical Engineering T Level revision and practice."
+}
